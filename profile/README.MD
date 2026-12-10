@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- BANNIÈRE / LOGO GESTALT DYNAMICS -->
-<p><img src="../assets/corporate/gestalt-dynamics-se.webp" width="100%" alt="Gestalt Dynamics SE — Epistemy is My Honor"></p>
+<p><img src="../assets/corporate/Gestal-Dynamics-SE-logo-correct.png" width="100%" alt="Gestalt Dynamics SE — Epistemy is My Honor"></p>
 
 <h1>GESTALT DYNAMICS SE</h1>
 
