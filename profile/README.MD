@@ -2,19 +2,21 @@
 <div align="center">
 
 <!-- BANNIÈRE / LOGO GESTALT DYNAMICS -->
-<!-- <img src="../assets/banner.png" width="100%" alt="Gestalt Dynamics SE"> -->
+<p><img src="../assets/corporate/gestalt-dynamics-se.webp" width="100%" alt="Gestalt Dynamics SE — Epistemy is My Honor"></p>
 
 <h1>GESTALT DYNAMICS SE</h1>
 
 <h3>Applied Sciences · Systems Engineering</h3>
 <h3>Unnecessary Human Friction Reduction</h3>
 
-<p><i>« We make Sciences with You(rs) »</i></p>
+<p><i>« We Applied Sciences with You{rs} »</i></p>
 
 <pre>
 PUBLIC ACCESS TERMINAL
 BIOLOGICAL CLEARANCE: SUFFICIENT
 </pre>
+
+<p><a href="#active-research-divisions"><b>TECHNOLOGIES</b></a> · <a href="#corporate-transmission"><b>TRANSMISSION</b></a> · <a href="#operational-principles"><b>DOCTRINE</b></a> · <a href="#contribution-protocol"><b>CONTRIBUTION</b></a></p>
 
 </div>
 
@@ -61,6 +63,192 @@ la solution est désormais le problème.</b></p>
 <p>La Corporation ne garantit pas l'immortalité de ses créations.</p>
 
 <p>Elle garantit simplement de ne pas les rendre volontairement indispensables avant leur mort.</p>
+
+<hr>
+
+<h2>ACTIVE RESEARCH DIVISIONS</h2>
+
+<h3 align="center">FEATURED TECHNOLOGY // KMCD</h3>
+
+<!-- ======================================= -->
+<!-- DIVISION 03 — HUMAN-MACHINE FRICTION    -->
+<!-- ======================================= -->
+
+<h3>03 // HUMAN-MACHINE FRICTION MANAGEMENT</h3>
+
+<h2>Kobayashi_Maru_Command_Deck</h2>
+
+<p><code>VERSION 0.18.9 · RUST / QT6 · ESTIMÉ TÉRATOLOGIQUEMENT VIABLE · BANC PUBLIC EN PRÉPARATION</code></p>
+
+<!-- Lien vers le dépôt de publication à activer après son ouverture publique. -->
+
+<p><b>Linux · Rust · Qt6 · GPL-3.0-only</b></p>
+<p>Quatre paquets Linux, sources exactes, signatures et assistant de construction préparés pour la version 0.18.9. Le banc d’essai demeure privé avant son ouverture.</p>
+
+<p>Interface destinée à éviter qu'une unité biologique doive mémoriser l'emplacement arbitraire de centaines de fonctions dispersées dans des logiciels ayant chacun réinventé le concept de menu.</p>
+
+<p>Le nombre de clics économisés n'a pas encore été converti en espérance de vie.</p>
+
+<p>Le département scientifique reste optimiste.</p>
+
+<div align="center">
+<p><a href="../assets/products/kmcd/cockpit-0.18.7.png"><img src="../assets/products/kmcd/cockpit-0.18.7.png" width="100%" alt="KMCD — cockpit de démonstration, trois decks logiciels"></a></p>
+<p><sub>KMCD // COCKPIT — capture de la version 0.18.7</sub></p>
+<table><tr><td align="center"><a href="../assets/products/kmcd/compositeur-0.18.7.png"><img src="../assets/products/kmcd/compositeur-0.18.7.png" width="100%" alt="KMCD — compositeur de profils"></a></td><td align="center"><a href="../assets/products/kmcd/profil-quotidien-0.18.7.png"><img src="../assets/products/kmcd/profil-quotidien-0.18.7.png" width="100%" alt="KMCD — assistant de profil quotidien"></a></td></tr><tr><td align="center"><sub>COMPOSITEUR DE PROFILS</sub></td><td align="center"><sub>PROFIL QUOTIDIEN</sub></td></tr></table>
+<p><sub>Captures de démonstration 0.18.7 — interfaces existantes, non maquettes.</sub></p>
+</div>
+
+<pre>
+INTERFACE     // PHYSICAL / SOFTWARE
+OBJECTIVE     // REDUCE EXECUTIVE FRICTION
+OPERATOR      // HUMAN
+SITUATION     // NO-WIN
+</pre>
+
+<hr>
+
+<h2>CORPORATE TRANSMISSION</h2>
+
+<div align="center">
+<p><b>GESTALT DYNAMICS SE // TRANSMISSION CORPORATIVE</b></p>
+<p><code>EN PRÉPARATION</code></p>
+<!-- À publication : miniature locale 16:9, cliquable vers la vidéo YouTube officielle. -->
+</div>
+
+<hr>
+
+<!-- ======================================= -->
+<!-- DIVISION 01 — COGNITIVE SYSTEMS          -->
+<!-- ======================================= -->
+
+<h3>01 // COGNITIVE SYSTEMS</h3>
+
+<h2>Engram_Hive</h2>
+
+<p><code>ALPHA</code></p>
+
+<!-- Insérer ici le logo Engram_Hive -->
+<!-- Insérer ici le lien vers le dépôt -->
+
+<p>Architecture cognitive locale destinée à conserver, relier et retrouver de l'information sans obliger son utilisateur à devenir administrateur système d'un terrier de plugins.</p>
+
+<pre>
+STATUS        // RESEARCH
+DATA          // LOCAL
+TELEMETRY     // 0
+DEPENDENCY    // CONTROLLED
+SURVIVAL      // UNDER EVALUATION
+</pre>
+
+<hr>
+
+<!-- ======================================= -->
+<!-- DIVISION 02 — HEURISTIC OPTIMIZATION     -->
+<!-- ======================================= -->
+
+<h3>02 // HEURISTIC OPTIMIZATION OF BIOLOGICAL UNITS</h3>
+
+<h2>Prisma&lt;&gt;Metrics</h2>
+
+<p><code>0.4.0-rc.5-3 · PRÉVERSION PRIVÉE · AVANT PUBLICATION</code></p>
+
+<!-- Lien vers le dépôt à activer après son ouverture publique. -->
+
+<p>Système d'analyse textuelle assisté par intelligences synthétiques.</p>
+
+<p>La Corporation reconnaît provisoirement que certains opérateurs humains souhaitent continuer à écrire eux-mêmes.</p>
+
+<p>Cette pratique historique est actuellement tolérée.</p>
+
+<p>Prisma_Metrics mesure, diagnostique, compare et expose.</p>
+
+<p><b>L'auteur reste responsable des dommages.</b></p>
+
+<div align="center">
+<p><a href="../assets/products/prisma/palette-rc4.png"><img src="../assets/products/prisma/palette-rc4.png" width="760" alt="Prisma Metrics — palette des actions heuristiques, capture RC4"></a></p>
+<p><sub>PRISMA&lt;&gt;METRICS // PALETTE DES ACTIONS — capture RC4, antérieure à la RC5-3.</sub></p>
+</div>
+
+<pre>
+EDITION       // EXPENDABLE DESIGNATED CASUALTY
+STATUS        // ALIVE
+PROGNOSIS     // RESERVED
+TELEMETRY     // ZERO
+HUMAN INPUT   // UNFORTUNATELY REQUIRED
+</pre>
+
+<blockquote>
+Your text may be bad.<br>
+Your data is still none of our business.
+</blockquote>
+
+<hr>
+
+<!-- ======================================= -->
+<!-- DIVISION 04 — SYSTEM KNOWLEDGE          -->
+<!-- ======================================= -->
+
+<h3>04 // SYSTEM KNOWLEDGE &amp; COMMAND INDEXING</h3>
+
+<h2>Metis</h2>
+
+<p><code>DEVELOPMENT</code></p>
+
+<!-- Insérer ici le logo Metis -->
+<!-- Insérer ici le lien vers le dépôt -->
+
+<p>Index bidirectionnel des commandes Linux.</p>
+
+<p>Parce que connaître l'existence d'une commande et retrouver sa syntaxe exacte sont deux fonctions cognitives que les concepteurs de systèmes ont historiquement décidé de considérer comme identiques.</p>
+
+<p><b>Ils ne le sont pas.</b></p>
+
+<hr>
+
+<!-- ======================================= -->
+<!-- DIVISION 05 — CONFIGURATION CONTAINMENT -->
+<!-- ======================================= -->
+
+<h3>05 // CONFIGURATION CONTAINMENT</h3>
+
+<h2>My Pretty Unicorn</h2>
+
+<p><code>TERMINER</code></p>
+
+<!-- Insérer ici le logo My Pretty Unicorn -->
+<!-- Insérer ici le lien vers le dépôt -->
+
+<p>Infrastructure de configuration destinée à éviter que six mois de personnalisation deviennent une tradition orale.</p>
+
+<pre>
+CONFIGURATION    // VERSIONED
+REPRODUCIBILITY  // EXPECTED
+MAGIC            // DOCUMENTED
+UNICORN          // PRETTY
+</pre>
+
+<p>La dénomination du projet n'a fait l'objet d'aucune étude de marché.</p>
+
+<p>C'est probablement pourquoi elle a survécu.</p>
+
+<hr>
+
+<!-- ======================================= -->
+<!-- DIVISION 06 — HARDWARE REHABILITATION   -->
+<!-- ======================================= -->
+
+<h3>06 // UNSUPERVISED HARDWARE REHABILITATION</h3>
+
+<h2>F7F7</h2>
+
+<p><code>STASE CRYOGÉNIQUE</code></p>
+
+<!-- Insérer ici le logo F7F7 -->
+<!-- Insérer ici le lien vers le dépôt -->
+
+<p>Programme expérimental visant à maintenir l'utilité d'un périphérique après que son constructeur a décidé que son existence dépendait d'un logiciel propriétaire.</p>
+
+<p><b>Le matériel ne semblait pas avoir été consulté.</b></p>
 
 <hr>
 
@@ -130,167 +318,6 @@ REALITY     &gt; PRESENTATION
 <p>Elle peut exposer vos erreurs avec une précision statistiquement vexante.</p>
 
 <p><b>Elle n'acquiert pas pour autant la propriété intellectuelle de votre cortex.</b></p>
-
-<hr>
-
-<h2>ACTIVE RESEARCH DIVISIONS</h2>
-
-<!-- ======================================= -->
-<!-- DIVISION 01 — COGNITIVE SYSTEMS          -->
-<!-- ======================================= -->
-
-<h3>01 // COGNITIVE SYSTEMS</h3>
-
-<h2>Engram_Hive</h2>
-
-<p><code>ALPHA</code></p>
-
-<!-- Insérer ici le logo Engram_Hive -->
-<!-- Insérer ici le lien vers le dépôt -->
-
-<p>Architecture cognitive locale destinée à conserver, relier et retrouver de l'information sans obliger son utilisateur à devenir administrateur système d'un terrier de plugins.</p>
-
-<pre>
-STATUS        // RESEARCH
-DATA          // LOCAL
-TELEMETRY     // 0
-DEPENDENCY    // CONTROLLED
-SURVIVAL      // UNDER EVALUATION
-</pre>
-
-<hr>
-
-<!-- ======================================= -->
-<!-- DIVISION 02 — HEURISTIC OPTIMIZATION     -->
-<!-- ======================================= -->
-
-<h3>02 // HEURISTIC OPTIMIZATION OF BIOLOGICAL UNITS</h3>
-
-<h2>Prisma&lt;&gt;Metrics</h2>
-
-<p><code>TERMINER-BETA AVANT PUBLICATION/ESTIMER COMME TERATOLOGIQUEMENT VIABLE</code></p>
-
-<!-- Insérer ici le logo Prisma_Metrics -->
-<!-- Insérer ici le lien vers le dépôt -->
-
-<p>Système d'analyse textuelle assisté par intelligences synthétiques.</p>
-
-<p>La Corporation reconnaît provisoirement que certains opérateurs humains souhaitent continuer à écrire eux-mêmes.</p>
-
-<p>Cette pratique historique est actuellement tolérée.</p>
-
-<p>Prisma_Metrics mesure, diagnostique, compare et expose.</p>
-
-<p><b>L'auteur reste responsable des dommages.</b></p>
-
-<pre>
-EDITION       // EXPENDABLE DESIGNATED CASUALTY
-STATUS        // ALIVE
-PROGNOSIS     // RESERVED
-TELEMETRY     // ZERO
-HUMAN INPUT   // UNFORTUNATELY REQUIRED
-</pre>
-
-<blockquote>
-Your text may be bad.<br>
-Your data is still none of our business.
-</blockquote>
-
-<hr>
-
-<!-- ======================================= -->
-<!-- DIVISION 03 — HUMAN-MACHINE FRICTION    -->
-<!-- ======================================= -->
-
-<h3>03 // HUMAN-MACHINE FRICTION MANAGEMENT</h3>
-
-<h2>Kobayashi_Maru_Command_Deck</h2>
-
-<p><code>VERSION RUST: ESTIMÉ TERATOLOGIQUEMENT VIABLE/ VERSION QT6&UPGRADE A VENIR </code></p>
-
-<!-- Insérer ici le logo KMCD -->
-<!-- Insérer ici le lien vers le dépôt -->
-
-<p>Interface destinée à éviter qu'une unité biologique doive mémoriser l'emplacement arbitraire de centaines de fonctions dispersées dans des logiciels ayant chacun réinventé le concept de menu.</p>
-
-<p>Le nombre de clics économisés n'a pas encore été converti en espérance de vie.</p>
-
-<p>Le département scientifique reste optimiste.</p>
-
-<pre>
-INTERFACE     // PHYSICAL / SOFTWARE
-OBJECTIVE     // REDUCE EXECUTIVE FRICTION
-OPERATOR      // HUMAN
-SITUATION     // NO-WIN
-</pre>
-
-<hr>
-
-<!-- ======================================= -->
-<!-- DIVISION 04 — SYSTEM KNOWLEDGE          -->
-<!-- ======================================= -->
-
-<h3>04 // SYSTEM KNOWLEDGE &amp; COMMAND INDEXING</h3>
-
-<h2>Metis</h2>
-
-<p><code>DEVELOPMENT</code></p>
-
-<!-- Insérer ici le logo Metis -->
-<!-- Insérer ici le lien vers le dépôt -->
-
-<p>Index bidirectionnel des commandes Linux.</p>
-
-<p>Parce que connaître l'existence d'une commande et retrouver sa syntaxe exacte sont deux fonctions cognitives que les concepteurs de systèmes ont historiquement décidé de considérer comme identiques.</p>
-
-<p><b>Ils ne le sont pas.</b></p>
-
-<hr>
-
-<!-- ======================================= -->
-<!-- DIVISION 05 — CONFIGURATION CONTAINMENT -->
-<!-- ======================================= -->
-
-<h3>05 // CONFIGURATION CONTAINMENT</h3>
-
-<h2>My Pretty Unicorn</h2>
-
-<p><code>TERMINER</code></p>
-
-<!-- Insérer ici le logo My Pretty Unicorn -->
-<!-- Insérer ici le lien vers le dépôt -->
-
-<p>Infrastructure de configuration destinée à éviter que six mois de personnalisation deviennent une tradition orale.</p>
-
-<pre>
-CONFIGURATION    // VERSIONED
-REPRODUCIBILITY  // EXPECTED
-MAGIC            // DOCUMENTED
-UNICORN          // PRETTY
-</pre>
-
-<p>La dénomination du projet n'a fait l'objet d'aucune étude de marché.</p>
-
-<p>C'est probablement pourquoi elle a survécu.</p>
-
-<hr>
-
-<!-- ======================================= -->
-<!-- DIVISION 06 — HARDWARE REHABILITATION   -->
-<!-- ======================================= -->
-
-<h3>06 // UNSUPERVISED HARDWARE REHABILITATION</h3>
-
-<h2>F7F7</h2>
-
-<p><code>STASE CRYOGÉNIQUE</code></p>
-
-<!-- Insérer ici le logo F7F7 -->
-<!-- Insérer ici le lien vers le dépôt -->
-
-<p>Programme expérimental visant à maintenir l'utilité d'un périphérique après que son constructeur a décidé que son existence dépendait d'un logiciel propriétaire.</p>
-
-<p><b>Le matériel ne semblait pas avoir été consulté.</b></p>
 
 <hr>
 
@@ -642,7 +669,7 @@ Mauvaises décisions architecturales
 
 <p>Applied Sciences</p>
 
-<h3>WE MAKE SCIENCES WITH YOU(RS)</h3>
+<h3>WE APPLIED SCIENCES WITH YOU{RS}</h3>
 
 <br>
 
@@ -654,7 +681,7 @@ Compiler selon ses dépendances.
 
 <br>
 
-<code>GD-SE // PUBLIC TERMINAL // BUILD [DATE]</code>
+<code>GD-SE // PUBLIC TERMINAL // BUILD 2026-12-10</code>
 
 <br><br>
 
